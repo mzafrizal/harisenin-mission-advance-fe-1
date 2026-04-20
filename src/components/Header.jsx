@@ -6,13 +6,14 @@ const Header = () => {
   return (
     <header>
       <div className="nav-left">
-        <Link to="/dashboard" className="logo">
+        <Link to="/beranda" className="logo">
           <FaClapperboard /> CHILL
         </Link>
         <nav className="nav-links">
-          <a href="#">Series</a>
-          <a href="#">Film</a>
-          <a href="#">Daftar Saya</a>
+          <Link to="/series">Series</Link>
+          <Link to="/film">Film</Link>
+          <Link to="/daftar-saya">Daftar Saya</Link>
+          <Link to="/admin">Kelola</Link>
         </nav>
       </div>
 

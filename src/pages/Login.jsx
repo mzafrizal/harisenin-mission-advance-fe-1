@@ -5,7 +5,7 @@ import AuthLayout from '../components/AuthLayout';
 const Login = () => {
   return (
     <AuthLayout title="Masuk" subtitle="Selamat datang kembali!">
-      <form action="/dashboard">
+      <form action="/beranda">
         <div className="form-group">
           <label htmlFor="username">Username</label>
           <input type="text" id="username" placeholder="Masukkan username" required />
